@@ -149,7 +149,7 @@ export const QUESTIONS = [
   },
   {
     q: 'Best competition result?',
-    a: 'SAKSI reached the top 50 at Healthkathon 2026, and ITTU Forensic reached the top 80 at PIDI DIGDAYA.',
+    a: 'SAKSI was a top 5 finalist at Healthkathon 2026 and won 2nd Honorable Mention. ITTU Forensic reached the top 80 at PIDI DIGDAYA.',
   },
   {
     q: 'Do you speak Mandarin?',
@@ -177,7 +177,7 @@ export const PROJECTS: Project[] = [
     tagline: 'AI phone calls that verify health insurance claims',
     detail: 'Calls JKN members to confirm that a claimed hospital service really happened, then shows their answers beside the claim so a BPJS verifier can decide. I built the frontend and combined BPJS sample data into the aggregates and datasets the database needed.',
     role: 'Frontend and data analyst',
-    result: 'Top 50, Healthkathon 2026',
+    result: '2nd Honorable Mention, Top 5 Finalist, Healthkathon 2026',
     tech: ['Twilio Voice', 'WhatsApp API', 'Speech-to-Text', 'Gemini on Vertex AI'],
     live: 'https://saksi-e7qnoeocsa-as.a.run.app/',
   },
